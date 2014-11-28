@@ -1,3 +1,10 @@
 CouchDB for Beginners (like me)::
 
     curl -X PUT http://username:password@127.0.0.1:5984/jrwdunham-firstcorpus/_design/log -d '{"validate_doc_update":"function(newDoc, oldDoc, userCtx) { log(userCtx); }"}'
+
+```javascript
+var validateDocUponUpdate = new FieldDB.FieldDBObject({"validate_doc_update":"function(newDoc, oldDoc, userCtx) { log(userCtx); }"});
+
+validateDocUponUpdate.dbname = "jrwdunham-firstcorpus";
+validateDocUponUpdate.save();
+```

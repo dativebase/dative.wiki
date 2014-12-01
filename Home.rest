@@ -6,6 +6,12 @@ Here are a set of planned features for Dative. They are sorted (though not super
 strictly) from most to least important. Note that you can substitute "datum"
 where I write "form".
 
+- authentication
+
+  - login/logout using FieldDB
+  - forgot password
+  - choose corpus (for LingSync API)
+
 - forms browse (view & collection)
 
   - buttons/shortcuts for actions on collection (e.g., expand/collapse all)
@@ -69,6 +75,8 @@ where I write "form".
   - regular expression macros (cool and important and fun!)
   - How does the OLD API's search API differ from what the LingSync corpus web
     service has to offer?
+
+    - For an answer, see https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/1753
 
 - search as resource interface
 

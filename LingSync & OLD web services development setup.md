@@ -1,12 +1,12 @@
-When developing Dative, it can be helpful to have both the LingSync and the OLD
+When developing Dative, it can be helpful to have both the FieldDB and the OLD
 web services running locally, so you can test full stack behaviour. This page
 is intended to help developers get these web services running locally.
 
 
-LingSync Web Services
+FieldDB Web Services
 ================================================================================
 
-LingSync has a few web services: one for authentication and another for corpora. To install a new developer machine use/read the bash install scripts for your platform mac, or linux.
+FieldDB has a few web services: one for authentication and another for corpora. To install a new developer machine use/read the bash install scripts for your platform mac, or linux.
 
 
 * [Mac developer script](https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_mac_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh)
@@ -19,7 +19,7 @@ $ cd $HOME/Downloads && wget https://raw.github.com/OpenSourceFieldlinguistics/F
 </pre>
   
 
-LingSync Authentication Web Service
+FieldDB Authentication Web Service
 --------------------------------------------------------------------------------
 
 Assuming you've run the above script which clones the FieldDB git repos and sets up your environment variables, the following should start the authentication web service locally.
@@ -43,7 +43,7 @@ AuthenticationWebService/lib/
 ```
 
 
-LingSync Corpus Web Service
+FieldDB Corpus Web Service
 --------------------------------------------------------------------------------
 
 The Corpus web service depends on CouchDB installed and running using HTTPS, and serving some template databases. If you run the above script it will attempt to set up your local couchdb for you, using current instructions. 

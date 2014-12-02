@@ -6,7 +6,10 @@ is intended to help developers get these web services running locally.
 FieldDB Web Services
 ================================================================================
 
-FieldDB has a few web services: one for authentication and another for corpora. To install a new developer machine use/read the bash install scripts for your platform mac, or linux.
+FieldDB has a few web services: one for authentication and another for corpora. 
+
+
+To install a new developer machine use/read the bash install scripts for your platform mac, or linux. Instructions as of November 2014 are pasted here. For updated instructions view the [FieldDB Wiki How to install on your own server](https://github.com/OpenSourceFieldlinguistics/FieldDB/wiki/How-to-install-on-your-own-server).
 
 
 * [Mac developer script](https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_mac_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh)

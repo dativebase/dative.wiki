@@ -2,7 +2,7 @@ LingSync Authentication Web Service
 ================================================================================
 
 Assuming you've cloned the FieldDB git repo, the following should start the 
-authentication web service locally.
+authentication web service locally.::
 
     $ cd ~/fielddbhome/AuthenticationWebService/
     $ ./switch_to_develop_locally_offline.sh
@@ -13,7 +13,7 @@ OLD Web Service
 ================================================================================
 
 The following should be the quickest way to install, configure and serve an OLD
-locally. (First two lines assume you're using Python's `virtualenv`.)
+locally. (First two lines assume you're using Python's `virtualenv`.)::
 
     $ virtualenv --no-site-packages env
     $ source env/bin/activate

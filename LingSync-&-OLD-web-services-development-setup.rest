@@ -1,5 +1,16 @@
-LingSync Authentication Web Service
+When developing Dative, it can be helpful to have both the LingSync and the OLD
+web services running locally, so you can test full stack behaviour. This page
+is intended to help developers get these web services running locally.
+
+
+LingSync Web Services
 ================================================================================
+
+LingSync has two web services: one for authentication and another for corpora.
+
+
+LingSync Authentication Web Service
+--------------------------------------------------------------------------------
 
 Assuming you've cloned the FieldDB git repo, the following should start the 
 authentication web service locally.::
@@ -7,6 +18,12 @@ authentication web service locally.::
     $ cd ~/fielddbhome/AuthenticationWebService/
     $ ./switch_to_develop_locally_offline.sh
     $ node service.js
+
+
+LingSync Corpus Web Service
+--------------------------------------------------------------------------------
+
+To do. (This just works on my machine. I don't yet understand/remember why.)
 
 
 OLD Web Service

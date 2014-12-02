@@ -27,7 +27,7 @@ FieldDB Authentication Web Service
 
 Assuming you've run the above script which clones the FieldDB git repos and sets up your environment variables, the following should start the authentication web service locally.
 
-    $ cd ~/fielddbhome/AuthenticationWebService/
+    $ cd $FIELDDB_HOME/AuthenticationWebService/
     $ ./switch_to_develop_locally_offline.sh
     $ node service.js
 
@@ -35,7 +35,7 @@ You can modify the [server config files](https://github.com/OpenSourceFieldlingu
 
 
 ```bash 
-$ tree AuthenticationWebService/lib/
+$ tree $FIELDDB_HOME/AuthenticationWebService/lib/
 AuthenticationWebService/lib/
 ├── couchkeys_devserver.js
 ├── couchkeys_local.js
